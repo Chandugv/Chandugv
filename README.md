@@ -1,6 +1,6 @@
 # Hi, I'm Chandu 👋
 
-Computer Science @ NHCE Bangalore · Cloud & Backend Engineering
+BCA @ NHCE Bangalore · Cloud & Backend Engineering
 
 ## Featured Projects
 - **[NHCE Lost & Found](https://github.com/Chandugv/NHCE-LOST_AND_FOUND)** — Flask campus lost-and-found app with NLP keyword matching, Docker, Terraform IaC (69 AWS resources), and a GitHub Actions CI/CD pipeline (41 pytest tests).
